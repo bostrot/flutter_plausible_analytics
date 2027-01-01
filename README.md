@@ -143,6 +143,9 @@ could not be made.
 
 [Plausible Analytics Docs](https://plausible.io/docs)
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## Releasing
 
 Pushing a `v<version>` tag that matches the version in `pubspec.yaml` runs
